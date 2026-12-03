@@ -1,4 +1,4 @@
-# Trench
+# TRENCH: Deep Dive
 
 A free daily trivia game. Name something that fits each prompt: obvious answers barely count, rare ones sink you deeper.
 
@@ -8,4 +8,4 @@ A free daily trivia game. Name something that fits each prompt: obvious answers 
 
 Play it: open `index.html`, or visit the GitHub Pages site for this repo.
 
-Inspired by Krillion, the original daily rare-answer game. Trench is an independent fan-made game.
+Inspired by Krillion, the original daily rare-answer game. TRENCH: Deep Dive is an independent fan-made game.
