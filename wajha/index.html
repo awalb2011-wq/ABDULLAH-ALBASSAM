@@ -44,6 +44,7 @@ header{position:sticky;top:0;z-index:9;background:var(--co);color:#fff}
 <a class="logo" href="#top"><i><svg width="18" height="18" viewBox="0 0 18 18"><path d="M1 7h16L15 2H3z" fill="#ff6b4a"/><rect x="3" y="8" width="12" height="9" rx="1" fill="#2340ff"/></svg></i><span lang="ar">واجهة</span><span lang="en">Wajha</span></a>
 <nav class="links">
 <a href="#services"><span lang="ar">الخدمات</span><span lang="en">Services</span></a>
+<a href="#checkup"><span lang="ar">فحص مجاني</span><span lang="en">Free checkup</span></a>
 <a href="#packages"><span lang="ar">الباقات</span><span lang="en">Packages</span></a>
 <a href="#work"><span lang="ar">نماذج</span><span lang="en">Demos</span></a>
 <a href="#faq"><span lang="ar">الأسئلة</span><span lang="en">FAQ</span></a>
@@ -135,6 +136,29 @@ header{position:sticky;top:0;z-index:9;background:var(--co);color:#fff}
 </div></section>
 
 <style>
+.ck{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:start;margin-top:24px}
+.ck ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.ck li{display:flex;gap:10px;align-items:flex-start;background:var(--co2,#f4f6ff);border-radius:14px;padding:12px 14px}
+.ck li::before{content:"✓";font-weight:700;color:#2340ff;flex:none}
+.why{border-inline-start:4px solid var(--acc,#ff6b4a);padding-inline-start:18px}
+.why p{margin:0 0 12px}
+@media(max-width:820px){.ck{grid-template-columns:1fr}}
+</style>
+<section class="band" id="checkup"><div class="wrap">
+<h2><span lang="ar">فحص مجاني لموقعك وحضورك على الإنترنت</span><span lang="en">A free checkup of your website and online presence</span></h2>
+<p class="muted" style="max-width:46em"><span lang="ar">أي أحد يقدر يسوي موقع اليوم. الفرق في موقع يشتغل صح كل يوم: أوقات صحيحة، روابط تفتح، وعميل يلقى اللي يبيه بسرعة. نفحص لك هذي النقاط مجاناً ونرسل لك تقرير مختصر بما يحتاج إصلاح.</span><span lang="en">Anyone can make a website today. What matters is a site that keeps working every day: correct hours, links that open, and customers finding what they need fast. We check these for free and send you a short report of what needs fixing.</span></p>
+<div class="ck">
+<ul id="cklist"></ul>
+<div class="why">
+<h3><span lang="ar">ليش هذا يهم مبيعاتك؟</span><span lang="en">Why does this matter for your sales?</span></h3>
+<p><span lang="ar">كثير من العملاء يشيكون على الأوقات والمنيو أو الخدمات قبل ما يجون. إذا ما لقوها، أو لقوا معلومة غلط، يروحون لغيرك بدون ما تدري.</span><span lang="en">Many customers check your hours and menu or services before they visit. If they can't find them, or find something wrong, they go elsewhere and you never know.</span></p>
+<p><span lang="ar">رابط مكسور، صفحة إنجليزي ما تفتح، أو حجز بالاتصال فقط: كل واحد منها خطوة زيادة بين العميل وبينك.</span><span lang="en">A broken link, an English page that doesn't open, or phone-only booking: each one is an extra step between a customer and you.</span></p>
+<p><span lang="ar">وبعد الإصلاح، باقة العناية الشهرية تخلي كل شيء محدّث: نعدل المنيو والأسعار والأوقات، ونفحص الموقع كل شهر.</span><span lang="en">After the fixes, the monthly care plan keeps everything current: we update menus, prices and hours, and check the site every month.</span></p>
+<a class="btn fill" href="#contact"><span lang="ar">اطلب فحصك المجاني</span><span lang="en">Request your free checkup</span></a>
+</div></div>
+</div></section>
+
+<style>
 .pk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
 .p{border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column}
 .p.hot{background:var(--co);color:#fff;border-color:var(--co)}.p.hot .muted{color:#dfe3ff}
@@ -147,7 +171,7 @@ header{position:sticky;top:0;z-index:9;background:var(--co);color:#fff}
 <section class="band" id="packages"><div class="wrap">
 <h2><span lang="ar">باقات بأسعار واضحة</span><span lang="en">Packages with clear prices</span></h2>
 <div class="pk" id="pk"></div>
-<div class="care"><strong style="font-size:20px"><span lang="ar">باقة العناية الشهرية</span><span lang="en">Monthly care plan</span></strong><span class="price" style="font-size:26px"><span lang="ar">١٩٩ ر.س / شهر</span><span lang="en">SAR 199 / month</span></span><span class="muted"><span lang="ar">تحديث المحتوى (حتى ساعتين)، نسخ احتياطي، مراقبة التشغيل، دعم عبر واتساب. إلغاء في أي وقت.</span><span lang="en">Content updates (up to 2 hrs), backups, uptime monitoring, WhatsApp support. Cancel anytime.</span></span></div>
+<div class="care"><strong style="font-size:20px"><span lang="ar">باقة العناية والصيانة الشهرية</span><span lang="en">Monthly care &amp; maintenance</span></strong><span class="price" style="font-size:26px"><span lang="ar">١٩٩ ر.س / شهر</span><span lang="en">SAR 199 / month</span></span><span class="muted"><span lang="ar">فحص شهري للموقع مع تقرير مختصر، تحديث المنيو والأسعار والأوقات (حتى ساعتين)، إصلاح الروابط المكسورة، نسخ احتياطي، مراقبة التشغيل، دعم مباشر. تنفع حتى لو موقعك الحالي ما سويناه. إلغاء في أي وقت.</span><span lang="en">Monthly site checkup with a short report, menu/price/hours updates (up to 2 hrs), broken-link fixes, backups, uptime monitoring, direct support. Works for your existing site too, even if we didn't build it. Cancel anytime.</span></span></div>
 <p class="note"><span lang="ar">الأسعار "تبدأ من" وتُحدد نهائياً في عرض سعر مكتوب قبل البدء. رسوم النطاق والخدمات المدفوعة من جهات أخرى تُحسب بتكلفتها وبموافقتك فقط.</span><span lang="en">Prices are "from" and are fixed in a written quote before work starts. Domain and any paid third-party services are charged at cost, only with your approval.</span></p>
 </div></section>
 
@@ -242,6 +266,7 @@ const svc=[
 ["متاجر على سلة وزد","Stores on Salla & Zid","نجهز متجرك على منصة سعودية موثوقة بدل بناء متجر من الصفر.","We set up your store on a trusted Saudi platform instead of building from scratch.","M4 7h16l-2 9H6zM9 20a1 1 0 1 0 0-.1M16 20a1 1 0 1 0 0-.1"],
 ["تجديد المواقع القديمة","Redesigns","موقعك قديم أو ما يفتح زين على الجوال؟ نعيد بناءه.","Old site or broken on phones? We rebuild it.","M4 12a8 8 0 0 1 14-5l2-2v6h-6l2-2a5 5 0 1 0 1 6"]];
 document.getElementById('svc').innerHTML=svc.map(s=>`<div class="card"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#2340ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${s[4]}"/></svg><h3><span lang="ar">${s[0]}</span><span lang="en">${s[1]}</span></h3><p><span lang="ar">${s[2]}</span><span lang="en">${s[3]}</span></p></div>`).join('');
+const ckl=[["الأوقات في الموقع تطابق خرائط Google وإنستغرام","Hours on your site match Google Maps and Instagram"],["كل الروابط تفتح (تواصل، واتساب، الخريطة، الشروط)","Every link works (contact, WhatsApp, map, terms)"],["الموقع سريع وواضح على الجوال","Fast and clear on phones"],["نسخة إنجليزية تفتح فعلاً","An English version that actually opens"],["طريق واضح للحجز أو الطلب","A clear path to book or order"],["عنوان الصفحة ووصفها يظهرون صح في Google","Page title and description show correctly on Google"],["شهادة الأمان (https) والنطاق شغالين","Security certificate (https) and domain working"]];
 const pk=[
 ["صفحة هبوط","Landing page","١٬٢٠٠","1,200","٥–٧ أيام","5–7 days",["صفحة واحدة بالعربي والإنجليزي","زر واتساب وخريطة","تهيئة أساسية لمحركات البحث"],["One page, Arabic + English","WhatsApp button and map","Basic SEO setup"]],
 ["موقع أعمال","Business site","٢٬٨٠٠","2,800","١٠–١٤ يوم","10–14 days",["حتى ٥ صفحات بلغتين","نموذج تواصل","ربط النطاق وشهادة الأمان"],["Up to 5 pages, both languages","Contact form","Domain + SSL setup"]],
@@ -254,12 +279,13 @@ const fq=[
 ["هل أقدر أعدل الموقع بنفسي؟","Can I edit the site myself?","القوائم والأسعار نخليها سهلة التعديل، أو نعدلها لك ضمن باقة العناية الشهرية.","We make menus and prices easy to edit, or we update them for you on the monthly care plan."],
 ["مين يملك الموقع والنطاق؟","Who owns the site and domain?","أنت. النطاق يُسجل باسمك وتستلم كل الملفات.","You do. The domain is registered in your name and you receive all files."],
 ["كم ياخذ وقت؟","How long does it take?","من ٥ أيام لصفحة الهبوط إلى أسبوعين للمواقع الكاملة، حسب سرعة وصول المحتوى.","From 5 days for a landing page to two weeks for a full site, depending on how fast content arrives."],
+["عندي موقع جاهز، تقدرون تساعدوني؟","I already have a website. Can you help?","نعم. نبدأ بفحص مجاني لموقعك الحالي، ثم نصلح المشاكل، وباقة العناية الشهرية تحافظ عليه محدّث.","Yes. We start with a free checkup of your current site, fix the problems, and the monthly care plan keeps it up to date."],
 ["هل تستخدمون صور من الإنترنت؟","Do you use images from the internet?","لا. نستخدم صورك أو صوراً مرخصة فقط.","No. We use only your photos or properly licensed images."]];
 document.getElementById('faqs').innerHTML=fq.map(q=>`<details><summary><span lang="ar">${q[0]}</span><span lang="en">${q[1]}</span></summary><p><span lang="ar">${q[2]}</span><span lang="en">${q[3]}</span></p></details>`).join('');
-const types=[["مقهى / مطعم","Café / restaurant"],["صالون / حلاقة","Salon / barbershop"],["مغسلة / تلميع سيارات","Car detailing"],["متجر","Retail store"],["عيادة / خدمات مهنية","Clinic / professional"],["غير ذلك","Other"]];
+const types=[["فحص / صيانة موقع حالي","Checkup / maintenance of an existing site"],["مقهى / مطعم","Café / restaurant"],["صالون / حلاقة","Salon / barbershop"],["مغسلة / تلميع سيارات","Car detailing"],["متجر","Retail store"],["عيادة / خدمات مهنية","Clinic / professional"],["غير ذلك","Other"]];
 const bt=document.getElementById('bt'),root=document.documentElement;
 const T=(a,e)=>root.lang==='ar'?a:e;
-function paint(){bt.innerHTML=types.map((t,i)=>`<option value="${i}">${T(t[0],t[1])}</option>`).join('');
+function paint(){document.getElementById('cklist').innerHTML=ckl.map(c=>`<li>${T(c[0],c[1])}</li>`).join('');bt.innerHTML=types.map((t,i)=>`<option value="${i}">${T(t[0],t[1])}</option>`).join('');
 const c=[];if(CONFIG.whatsapp)c.push(`<div>WhatsApp: <a href="https://wa.me/${CONFIG.whatsapp}" dir="ltr">+${CONFIG.whatsapp}</a></div>`);if(CONFIG.email)c.push(`<div>${T('البريد','Email')}: <a href="mailto:${CONFIG.email}" dir="ltr">${CONFIG.email}</a></div>`);
 document.getElementById('chan').innerHTML=c.join('');}
 function setLang(l){root.lang=l;root.dir=l==='ar'?'rtl':'ltr';paint();try{localStorage.setItem('wj-lang',l)}catch(e){}}
