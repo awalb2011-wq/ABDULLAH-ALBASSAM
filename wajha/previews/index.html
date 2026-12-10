@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wajha proposal previews</title>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--co:#2340ff;--acc:#ff6b4a;--ink:#111427;--soft:#5a5f78;--line:#e3e5f0}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 "IBM Plex Sans Arabic",system-ui,sans-serif;color:var(--ink);background:#fff}
+header{background:var(--co);color:#fff;padding:36px max(5vw,16px)}h1{font:700 clamp(28px,4vw,40px)/1.15 "Readex Pro",sans-serif;margin:0 0 8px}
+header p{margin:0;opacity:.9;max-width:44em}.note{background:#fff4d6;padding:12px max(5vw,16px);font-size:14px}
+main{padding:28px max(5vw,16px);max-width:1240px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+a.card{display:block;border:1px solid var(--line);border-radius:18px;padding:18px 20px;text-decoration:none;color:inherit}
+a.card:hover,a.card:focus-visible{border-color:var(--co);outline:none}
+.card b{font:700 19px "Readex Pro",sans-serif;display:block}.card span{color:var(--soft);font-size:14px}
+.tag{display:inline-block;font-size:12px;font-weight:600;background:#eef0ff;color:var(--co);border-radius:999px;padding:2px 10px;margin-top:8px}
+h2{font:700 22px "Readex Pro",sans-serif;margin:28px 0 12px}
+</style>
+</head>
+<body>
+<header><h1>معاينات واجهة · Wajha previews</h1>
+<p>معاينات مقترحة صممناها لأنشطة في الرياض لنريهم شكل موقعهم قبل أي اتفاق. Proposal previews we designed to show Riyadh businesses what their site could look like, before any agreement.</p></header>
+<div class="note">هذه معاينات مقترحة وليست مشاريع عملاء منجزة، ولم تعتمدها الأنشطة المذكورة. These are proposals, not completed client projects, and are not endorsed by the businesses named.</div>
+<main>
+<h2>نموذج تجريبي · Portfolio demo</h2>
+<div class="grid"><a class="card" href="../demo-cafe/"><b>Habba Coffee · حبّة</b><span>Fictional café brand</span><br><i class="tag">Demo</i></a></div>
+<h2>معاينات مقترحة · Proposal previews</h2>
+<div class="grid" id="g"></div>
+</main>
+<script>
+{const L=[["mirzam","Mirzam · مرزم","Restaurant · An Nakheel"],["auria","Auria · أوريا","Restaurant · An Nakheel"],["basementers","Basementers","Roastery · Al Malqa"],["rezone","REZONE Coffee","Café · Al Malqa"],["74-lounge","74 Lounge","Coffee lounge · Al Yasmin"],["sunnyside","The Sunnyside","Breakfast · An Narjis"],["furn-layla","Furn Layla · فرن ليلى","24h bakery · An Narjis"],["coucou-bake","Coucou Bake","Bakery café · Al Aqiq"],["queen-anne","Queen Anne Roastery","Roastery · Al Malqa"],["ceramic-plus","Ceramic Plus","Car protection · Al Wurud"],["protect-you","Protect You","Car protection · Ar Rimal"],["nice-beard","Nice Beard","Barbershop · Hittin"]];
+document.getElementById('g').innerHTML=L.map(x=>`<a class="card" href="../p/${x[0]}/"><b>${x[1]}</b><span>${x[2]}</span><br><i class="tag">Proposal preview</i></a>`).join('');}
+</script>
+</body>
+</html>
