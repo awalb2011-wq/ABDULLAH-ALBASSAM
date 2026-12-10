@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Habba Coffee demo</title>
+<meta name="claude:search" content="Portfolio demo website for a fictional Riyadh specialty café, in Arabic and English. Visitors browse a priced menu by category, check opening hours and location, and fill in a table-booking request. Warm dark-roast brown and crema palette with an illustrated coffee bar.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE warm, neighbourly, unhurried
+   IDEA the café's own menu board and counter
+   PICTURE illustrated coffee bar: dallah, cups, glowing pendant lamps
+   COLOUR dark roast field, white ground, crema accent
+   TYPE Reem Kufi headings, Plex Sans Arabic body; LAYOUT menu board centre stage */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#140b07);--ink:light-dark(#22140d,#f5ece2);--soft:light-dark(#6e5a4c,#bba596);--roast:#2b1810;--crema:#c98a4b;--tint:light-dark(#f7efe6,#22140d);--line:light-dark(#ecdfd2,#3a271c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Reem Kufi","IBM Plex Sans Arabic",sans-serif;line-height:1.1;text-wrap:balance;margin:0 0 .45em}h2{font-size:clamp(30px,3.6vw,44px)}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.wrap{max-width:1180px;margin:auto}
+html[lang=ar] [lang=en],html[lang=en] [lang=ar]{display:none!important}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font:inherit;font-weight:600;text-decoration:none;border:2px solid currentColor;cursor:pointer;background:none;color:inherit}
+.btn.fill{background:var(--crema);border-color:var(--crema);color:#1d0f07}
+:focus-visible{outline:3px solid var(--crema);outline-offset:3px}html{scroll-padding-top:110px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.ribbon{background:#ffd84d;color:#1d1400;text-align:center;font-size:14px;font-weight:600;padding:8px 16px}
+header{position:sticky;top:0;z-index:9;background:var(--roast);color:#f5ece2}
+.nav{display:flex;gap:18px;align-items:center;padding:12px max(5vw,16px);max-width:1280px;margin:auto;flex-wrap:wrap}
+.logo{font:700 24px "Reem Kufi",sans-serif;text-decoration:none;color:inherit}.logo b{color:var(--crema)}
+.nav nav{display:flex;gap:18px;margin-inline-start:auto}.nav nav a{color:inherit;text-decoration:none;padding:10px 0;opacity:.9}
+.lang{background:var(--crema);color:#1d0f07;border:0;border-radius:999px;min-height:44px;padding:0 16px;font:600 15px inherit;cursor:pointer}
+@media(max-width:700px){.nav nav{display:none}.lang{margin-inline-start:auto}}
+</style>
+<div class="ribbon" role="note"><span lang="ar">نموذج تجريبي من استوديو واجهة — «حبّة» علامة خيالية وليست نشاطاً حقيقياً</span><span lang="en">Portfolio demo by Wajha studio — "Habba" is a fictional brand, not a real business</span></div>
+<header><div class="nav">
+<a class="logo" href="#top"><span lang="ar">حبّة <b>●</b></span><span lang="en">Habba <b>●</b></span></a>
+<nav><a href="#menu"><span lang="ar">القائمة</span><span lang="en">Menu</span></a><a href="#visit"><span lang="ar">زورنا</span><span lang="en">Visit</span></a><a href="#book"><span lang="ar">احجز</span><span lang="en">Book</span></a></nav>
+<button class="lang" id="lang" type="button"><span lang="ar">English</span><span lang="en">العربية</span></button>
+</div></header>
+
+<style>
+.hero{background:var(--roast);color:#f5ece2}
+.hg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,5.4vw,62px)}.hero p{font-size:18px;opacity:.88;max-width:30em;margin:0 0 26px}
+.open{display:inline-flex;gap:8px;align-items:center;background:#ffffff14;border-radius:999px;padding:6px 14px;font-size:14px;margin-bottom:18px}
+.open i{width:9px;height:9px;border-radius:50%;background:#7ad37a}.open.shut i{background:#e66}
+.bar{width:100%;height:auto;display:block}
+@media(max-width:820px){.hg{grid-template-columns:1fr}}
+</style>
+<section class="band hero" id="top"><div class="wrap hg">
+<div>
+<div class="open" id="open"><i></i><span id="openTxt"></span></div>
+<h1><span lang="ar">قهوة مختصة على مهل، في قلب حيّك</span><span lang="en">Slow specialty coffee, right in your neighbourhood</span></h1>
+<p><span lang="ar">حبوب نحمّصها أسبوعياً، قهوة سعودية بالهيل، وحلى بيتي. تعال اجلس، أو خذ قهوتك معك.</span><span lang="en">Beans roasted weekly, Saudi coffee with cardamom, and homemade sweets. Stay a while, or take it to go.</span></p>
+<a class="btn fill" href="#menu"><span lang="ar">شوف القائمة</span><span lang="en">See the menu</span></a> <a class="btn" href="#book"><span lang="ar">احجز طاولة</span><span lang="en">Book a table</span></a>
+</div>
+<svg class="bar" viewBox="0 0 520 400" role="img" aria-label="Illustrated coffee bar with a dallah and cups under pendant lamps">
+<defs><clipPath id="cl"><rect width="520" height="400" rx="26"/></clipPath><g id="lamp"><path d="M0 0v60" stroke="#c98a4b" stroke-width="2"/><path d="M-26 86a26 26 0 0 1 52 0z" fill="#c98a4b"/><circle cy="88" r="9" fill="#ffe2b0"/></g><radialGradient id="glow" cx=".5" cy="0" r=".62"><stop offset="0" stop-color="#ffcf8a" stop-opacity=".55"/><stop offset="1" stop-color="#ffcf8a" stop-opacity="0"/></radialGradient>
+<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a6436"/><stop offset="1" stop-color="#6b4022"/></linearGradient>
+<linearGradient id="brass" x1="0" x2="1"><stop offset="0" stop-color="#e8b85c"/><stop offset=".6" stop-color="#c98a4b"/><stop offset="1" stop-color="#8f5a2a"/></linearGradient></defs>
+<g clip-path="url(#cl)"><rect width="520" height="400" fill="#3a2217"/>
+<use href="#lamp" x="130"/><use href="#lamp" x="260"/><use href="#lamp" x="390"/>
+<ellipse cx="260" cy="130" rx="260" ry="120" fill="url(#glow)"/>
+<g fill="#4c2d1e"><rect x="40" y="150" width="440" height="10" rx="3"/><rect x="40" y="200" width="440" height="10" rx="3"/></g>
+<g fill="#c98a4b"><rect x="70" y="120" width="26" height="30" rx="4"/><rect x="104" y="128" width="22" height="22" rx="4"/><rect x="380" y="118" width="30" height="32" rx="4"/><rect x="418" y="126" width="24" height="24" rx="4"/></g>
+<g fill="#e6d6bf"><rect x="160" y="176" width="20" height="24" rx="3"/><rect x="186" y="172" width="20" height="28" rx="3"/><rect x="310" y="176" width="20" height="24" rx="3"/></g>
+<rect x="30" y="270" width="460" height="130" fill="url(#wood)"/><rect x="30" y="262" width="460" height="14" rx="4" fill="#b37a46"/>
+<g transform="translate(150 178)"><path d="M30 84c-22 0-30-16-26-40l10-30h32l10 30c4 24-4 40-26 40z" fill="url(#brass)"/><path d="M14 14h32l-6-12H20z" fill="#e8b85c"/><path d="M24 0l6-12 6 12" fill="#e8b85c"/><path d="M52 40c18-6 30-22 34-34" stroke="url(#brass)" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M8 32C-8 40-8 62 6 66" stroke="#8f5a2a" stroke-width="5" fill="none"/></g>
+<g transform="translate(290 228)"><path d="M0 0h40l-4 32H4z" fill="#f5ece2"/><path d="M40 8c12 0 12 16 0 16" stroke="#f5ece2" stroke-width="4" fill="none"/><ellipse cx="20" cy="2" rx="20" ry="4" fill="#6b4022"/></g>
+<g transform="translate(356 236)"><path d="M0 0h22l-3 24H3z" fill="#f5ece2"/><ellipse cx="11" cy="2" rx="11" ry="3" fill="#c98a4b"/></g>
+<path d="M305 214c-6-10 6-14 0-24M317 214c-6-10 6-14 0-24" stroke="#f5ece2" stroke-width="2.5" fill="none" opacity=".55" stroke-linecap="round"/>
+</g></svg>
+</div></section>
+
+<style>
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 22px}
+.tab{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.tab[aria-selected=true]{background:var(--roast);color:#f5ece2;border-color:var(--roast)}
+.board{background:var(--tint);border-radius:24px;padding:clamp(18px,3vw,34px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 40px}
+.item{display:flex;gap:12px;align-items:baseline;padding:14px 0;border-bottom:1px dashed var(--line)}
+.item h3{font-size:19px;margin:0}.item p{margin:2px 0 0;color:var(--soft);font-size:14px}
+.item .pr{margin-inline-start:auto;font-weight:600;white-space:nowrap;color:var(--crema)}
+.sm{font-size:13px;color:var(--soft);margin-top:12px}
+@media(max-width:700px){.board{grid-template-columns:1fr}}
+</style>
+<section class="band" id="menu"><div class="wrap">
+<h2><span lang="ar">القائمة</span><span lang="en">Menu</span></h2>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="board" id="board" role="tabpanel"></div>
+<p class="sm"><span lang="ar">الأسعار بالريال السعودي وشاملة الضريبة. أصناف وأسعار تجريبية للعرض فقط.</span><span lang="en">Prices in SAR, VAT included. Sample items and prices for demonstration only.</span></p>
+</div></section>
+
+<style>
+.vs{background:var(--roast);color:#f5ece2}
+.vg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hrs{width:100%;border-collapse:collapse;font-size:16px}.hrs td{padding:10px 0;border-bottom:1px solid #ffffff22}.hrs td:last-child{text-align:end;white-space:nowrap}
+.hrs tr.today td{color:var(--crema);font-weight:600}
+.map{border-radius:22px;overflow:hidden;background:#4a2e20}.map svg{display:block;width:100%;height:auto}
+@media(max-width:820px){.vg{grid-template-columns:1fr}}
+</style>
+<section class="band vs" id="visit"><div class="wrap vg">
+<div><h2><span lang="ar">زورنا</span><span lang="en">Visit us</span></h2>
+<p style="opacity:.85"><span lang="ar">الرياض — العنوان وموقع الخريطة يُضافان من بيانات العميل الحقيقية.</span><span lang="en">Riyadh — the real address and map pin come from the client's own details.</span></p>
+<table class="hrs"><tbody id="hrs"></tbody></table></div>
+<div class="map"><svg viewBox="0 0 480 300" role="img" aria-label="Stylised neighbourhood map"><rect width="480" height="300" fill="#4a2e20"/><g stroke="#6b4530" stroke-width="18"><path d="M0 90h480M0 210h480M120 0v300M330 0v300"/></g><g stroke="#5a3a28" stroke-width="8"><path d="M0 150h480M230 0v300"/></g><rect x="250" y="110" width="60" height="80" rx="8" fill="#5e3d2a"/><circle cx="280" cy="140" r="22" fill="#c98a4b"/><path d="M280 186l-16-30h32z" fill="#c98a4b"/><circle cx="280" cy="140" r="9" fill="#2b1810"/></svg></div>
+</div></section>
+
+<style>
+.bk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px)}
+form{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}label{display:grid;gap:6px;font-weight:600;font-size:15px}.full{grid-column:1/-1}
+input,select{font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px}
+#res{display:none;background:var(--tint);border-radius:16px;padding:16px}
+@media(max-width:820px){.bk{grid-template-columns:1fr}}@media(max-width:480px){form{grid-template-columns:1fr}}
+</style>
+<section class="band" id="book"><div class="wrap bk">
+<div><h2><span lang="ar">احجز طاولتك</span><span lang="en">Book your table</span></h2>
+<p style="color:var(--soft);font-size:17px"><span lang="ar">املأ الطلب ويتجهز لك كرسالة واتساب للمقهى. في الموقع الحقيقي يوصل الطلب مباشرة لرقم المقهى.</span><span lang="en">Fill this in and it becomes a WhatsApp message to the café. On the real site it goes straight to the café's number.</span></p></div>
+<form id="f" novalidate>
+<label><span lang="ar">الاسم</span><span lang="en">Name</span><input id="nm" autocomplete="name" required></label>
+<label><span lang="ar">عدد الأشخاص</span><span lang="en">Guests</span><select id="ppl"></select></label>
+<label><span lang="ar">التاريخ</span><span lang="en">Date</span><input type="date" id="dt" required></label>
+<label><span lang="ar">الوقت</span><span lang="en">Time</span><input type="time" id="tm" value="19:00" required></label>
+<button class="btn fill full" type="submit" style="justify-self:start"><span lang="ar">جهّز الحجز</span><span lang="en">Prepare booking</span></button>
+<div id="res" class="full" role="status"></div>
+</form></div></section>
+
+<style>footer{background:#140b07;color:#bba596;font-size:14px;text-align:center}</style>
+<footer class="band" style="padding-block:28px"><span lang="ar">نموذج تجريبي صممه استوديو واجهة. «حبّة» علامة خيالية.</span><span lang="en">Demo designed by Wajha studio. "Habba" is a fictional brand.</span></footer>
+
+<script>
+{
+const root=document.documentElement,T=(a,e)=>root.lang==='ar'?a:e;
+const menu={
+coffee:[["إسبريسو","Espresso","جرعة مزدوجة من حبوب إثيوبية","Double shot, Ethiopian beans",12],["كورتادو","Cortado","إسبريسو مع حليب مبخر قليل","Espresso cut with steamed milk",16],["فلات وايت","Flat white","قوام حريري وطعم قوي","Silky texture, bold flavour",18],["لاتيه بالهيل","Cardamom latte","لاتيه بلمسة هيل محلية","Latte with a touch of cardamom",21],["V60","V60","تقطير يدوي، محصول الأسبوع","Hand-poured, this week's roast",22],["كولد برو","Cold brew","منقوع ١٨ ساعة","Steeped 18 hours",19]],
+saudi:[["قهوة سعودية — دلة صغيرة","Saudi coffee — small dallah","بالهيل والزعفران، تكفي ٢–٣","Cardamom & saffron, serves 2–3",28],["قهوة سعودية — دلة كبيرة","Saudi coffee — large dallah","تكفي ٥–٦ أشخاص","Serves 5–6",45],["تمر سكري","Sukkari dates","طبق تمر مع القهوة","Plate of dates with your coffee",10],["شاي بالنعناع","Mint tea","إبريق لشخصين","Pot for two",14]],
+sweet:[["كيكة تمر","Date cake","مع صوص الدبس","With date-molasses sauce",24],["تشيز كيك بالزعفران","Saffron cheesecake","وصفة البيت","House recipe",27],["كروسون زبدة","Butter croissant","يُخبز صباحاً","Baked every morning",13],["كوكيز شوكولاتة","Chocolate cookie","طري من الوسط","Soft centre",11]]};
+const cats=[["coffee","قهوة مختصة","Specialty coffee"],["saudi","القهوة السعودية","Saudi coffee"],["sweet","حلى","Sweets"]];
+let cur='coffee';
+const days=[["الأحد","Sunday","6:30 ص – 12:00 م","6:30am – midnight"],["الاثنين","Monday","6:30 ص – 12:00 م","6:30am – midnight"],["الثلاثاء","Tuesday","6:30 ص – 12:00 م","6:30am – midnight"],["الأربعاء","Wednesday","6:30 ص – 12:00 م","6:30am – midnight"],["الخميس","Thursday","6:30 ص – 1:00 ص","6:30am – 1am"],["الجمعة","Friday","1:00 م – 1:00 ص","1pm – 1am"],["السبت","Saturday","7:00 ص – 12:00 م","7am – midnight"]];
+const n=d=>root.lang==='ar'?d.toLocaleString('ar-SA'):String(d);
+function draw(){
+document.getElementById('tabs').innerHTML=cats.map(c=>`<button class="tab" role="tab" data-c="${c[0]}" aria-selected="${c[0]===cur}">${T(c[1],c[2])}</button>`).join('');
+document.getElementById('board').innerHTML=menu[cur].map(i=>`<div class="item"><div><h3>${T(i[0],i[1])}</h3><p>${T(i[2],i[3])}</p></div><span class="pr">${T(n(i[4])+' ر.س','SAR '+i[4])}</span></div>`).join('');
+const wd=new Date().getDay();
+document.getElementById('hrs').innerHTML=days.map((d,i)=>`<tr class="${i===wd?'today':''}"><td>${T(d[0],d[1])}</td><td>${T(d[2],d[3])}</td></tr>`).join('');
+const oc=[[6.5,24],[6.5,24],[6.5,24],[6.5,24],[6.5,25],[13,25],[7,24]],h=new Date().getHours()+new Date().getMinutes()/60,yd=oc[(wd+6)%7];
+const openNow=(h>=oc[wd][0]&&h<oc[wd][1])||(h+24<yd[1]);
+const o=document.getElementById('open');o.classList.toggle('shut',!openNow);document.getElementById('openTxt').textContent=openNow?T('مفتوح الآن','Open now'):T('مغلق الآن','Closed now');
+document.getElementById('ppl').innerHTML=[1,2,3,4,5,6,8,10].map(x=>`<option>${n(x)}</option>`).join('');}
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(b){cur=b.dataset.c;draw()}});
+function setLang(l){root.lang=l;root.dir=l==='ar'?'rtl':'ltr';draw();try{localStorage.setItem('hb-lang',l)}catch(e){}}
+let s='ar';try{s=localStorage.getItem('hb-lang')||'ar'}catch(e){}setLang(s);
+document.getElementById('lang').addEventListener('click',()=>setLang(root.lang==='ar'?'en':'ar'));
+const t=new Date();document.getElementById('dt').value=`${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,'0')}-${String(t.getDate()).padStart(2,'0')}`;
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const r=document.getElementById('res'),nm=document.getElementById('nm').value.trim();r.style.display='block';
+if(!nm){r.textContent=T('فضلاً اكتب اسمك.','Please enter your name.');return}
+const ppl=document.getElementById('ppl'),msg=T(`حجز طاولة: ${nm}، ${ppl.value} أشخاص، ${document.getElementById('dt').value} الساعة ${document.getElementById('tm').value}`,`Table booking: ${nm}, ${ppl.value} guests, ${document.getElementById('dt').value} at ${document.getElementById('tm').value}`);
+r.textContent='';const b=document.createElement('strong');b.textContent=T('رسالتك جاهزة للإرسال عبر واتساب:','Ready to send via WhatsApp:');const p=document.createElement('p');p.textContent=msg;const i=document.createElement('p');i.style.cssText='font-size:13px;color:var(--soft);margin:0';i.textContent=T('(في النموذج التجريبي لا تُرسل أي رسالة)','(Nothing is sent in this demo)');r.append(b,p,i);});
+}
+</script>
+</body>
+</html>
