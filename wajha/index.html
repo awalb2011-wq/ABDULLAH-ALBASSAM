@@ -191,18 +191,26 @@ header{position:sticky;top:0;z-index:9;background:var(--co);color:#fff}
 @media(max-width:820px){.wk{grid-template-columns:1fr}}
 </style>
 <section class="band work" id="work"><div class="wrap">
-<h2><span lang="ar">نماذج من شغلنا</span><span lang="en">Demo work</span></h2>
-<div class="wk">
-<a class="demo" id="demoLink" href="#contact" aria-label="Open café demo">
-<b><span lang="ar">نموذج تجريبي</span><span lang="en">Portfolio demo</span></b>
-<svg viewBox="0 0 320 200" width="78%"><rect width="320" height="200" rx="14" fill="#f4ece0"/><rect width="320" height="70" rx="14" fill="#3b2418"/><rect y="56" width="320" height="14" fill="#3b2418"/><rect x="20" y="22" width="110" height="12" rx="6" fill="#f4ece0"/><rect x="20" y="42" width="70" height="8" rx="4" fill="#c98a4b"/><g fill="#e6d6bf"><rect x="20" y="86" width="86" height="96" rx="10"/><rect x="117" y="86" width="86" height="96" rx="10"/><rect x="214" y="86" width="86" height="96" rx="10"/></g><g fill="#c98a4b"><circle cx="63" cy="122" r="18"/><circle cx="160" cy="122" r="18"/><circle cx="257" cy="122" r="18"/></g></svg>
-</a>
-<div>
-<span class="tag"><span lang="ar">مقهى — علامة خيالية</span><span lang="en">Café — fictional brand</span></span>
-<h3 style="font-size:26px"><span lang="ar">مقهى «حبّة»</span><span lang="en">Habba Coffee</span></h3>
-<p class="muted" style="font-size:16px"><span lang="ar">موقع ثنائي اللغة فيه قائمة بالأسعار، ساعات العمل، موقع على الخريطة، وحجز طاولة عبر واتساب. هذا نموذج لعرض قدراتنا وليس مشروع عميل.</span><span lang="en">Bilingual site with a priced menu, opening hours, map location and WhatsApp table booking. This is a demo to show our work — not a client project.</span></p>
-<p class="muted"><span lang="ar">نماذج قادمة: صالون حلاقة، مغسلة سيارات، عيادة.</span><span lang="en">Coming next: barbershop, car detailing, clinic.</span></p>
-</div></div></div></section>
+<h2><span lang="ar">نماذج من شغلنا</span><span lang="en">Our demo work</span></h2>
+<p class="muted" style="max-width:44em"><span lang="ar">علامات خيالية صممناها لنوريك شكل الموقع قبل ما تدفع. كل نموذج يفتح على الجوال، فيه أسعار وأوقات وحجز عبر واتساب.</span><span lang="en">Fictional brands we designed to show you the result before you pay. Each one works on phones, with prices, hours and WhatsApp booking.</span></p>
+<div class="pf">
+<a class="pc" href="demo-cafe/" target="_blank" rel="noopener"><img src="demo-cafe/og.png" alt="Habba Coffee demo website" loading="lazy" width="1200" height="630"><span class="tag"><span lang="ar">مقهى</span><span lang="en">Café</span></span><h3><span lang="ar">مقهى «حبّة»</span><span lang="en">Habba Coffee</span></h3><p class="muted"><span lang="ar">منيو بالأسعار، مفتوح الآن، حجز طاولة</span><span lang="en">Priced menu, open-now badge, table booking</span></p></a>
+<a class="pc" href="p/demo-barber/" target="_blank" rel="noopener"><img src="p/demo-barber/og.png" alt="Qassa Barbers demo website" loading="lazy" width="1200" height="630"><span class="tag"><span lang="ar">صالون حلاقة</span><span lang="en">Barbershop</span></span><h3><span lang="ar">«قصّة»</span><span lang="en">Qassa Barbers</span></h3><p class="muted"><span lang="ar">قائمة أسعار واضحة وحجز موعد</span><span lang="en">Clear price list and appointment booking</span></p></a>
+<a class="pc" href="p/demo-detailing/" target="_blank" rel="noopener"><img src="p/demo-detailing/og.png" alt="Lamaa Detailing demo website" loading="lazy" width="1200" height="630"><span class="tag"><span lang="ar">عناية بالسيارات</span><span lang="en">Car detailing</span></span><h3><span lang="ar">«لمعة»</span><span lang="en">Lamaa Detailing</span></h3><p class="muted"><span lang="ar">مقارنة باقات وطلب حجز حسب الخدمة</span><span lang="en">Package comparison and booking by service</span></p></a>
+</div>
+<p class="note"><span lang="ar">كل النماذج أعلاه لعلامات خيالية، وليست مشاريع عملاء.</span><span lang="en">All demos above are fictional brands, not client projects.</span></p>
+</div></section>
+<style>
+.pf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:24px}
+.pc{display:block;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
+.pc:hover{transform:translateY(-4px);box-shadow:0 14px 34px #0f1a5a22}
+.pc img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-bottom:1px solid var(--line)}
+.pc .tag{margin:16px 18px 0}.pc h3{margin:8px 18px 4px;font-size:20px}.pc p{margin:0 18px 18px}
+@media(max-width:900px){.pf{grid-template-columns:1fr}}
+.wa{position:fixed;inset-block-end:18px;inset-inline-end:18px;z-index:50;display:flex;align-items:center;gap:8px;background:#25d366;color:#06301a;font-weight:700;text-decoration:none;padding:12px 16px;border-radius:999px;box-shadow:0 8px 24px #0004}
+.wa svg{width:22px;height:22px}
+@media print{.wa{display:none}}
+</style>
 
 <style>
 .ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
@@ -264,7 +272,7 @@ footer{background:#0b1030;color:#c9cdf0;font-size:14px}footer h3{color:#fff;font
 
 <script>
 {
-const CONFIG={email:"awalb2011@gmail.com",whatsapp:"",demoUrl:"demo-cafe/"};// fill in: business email, WhatsApp number in international format (9665XXXXXXXX), café demo link
+const CONFIG={email:"awalb2011@gmail.com",whatsapp:"966556891230",demoUrl:"demo-cafe/"};window.WAJHA_WA=CONFIG.whatsapp;// fill in: business email, WhatsApp number in international format (9665XXXXXXXX), café demo link
 const svc=[
 ["مقاهي ومطاعم","Cafés & restaurants","قائمة بالأسعار، ساعات، خريطة، وحجز أو طلب عبر واتساب.","Menu with prices, hours, map, and WhatsApp booking or ordering.","M4 10h14v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM18 11h2a2 2 0 0 1 0 4h-2"],
 ["مواقع الشركات","Business websites","صفحات تعرّف بخدماتك وتبني الثقة وتجيب لك استفسارات.","Pages that explain your services, build trust and bring enquiries.","M4 20V6l8-3 8 3v14zM9 20v-5h6v5"],
@@ -299,7 +307,7 @@ function setLang(l){root.lang=l;root.dir=l==='ar'?'rtl':'ltr';paint();try{localS
 let saved='ar';try{saved=localStorage.getItem('wj-lang')||'ar'}catch(e){}
 setLang(saved);
 document.getElementById('lang').addEventListener('click',()=>setLang(root.lang==='ar'?'en':'ar'));
-if(CONFIG.demoUrl){const d=document.getElementById('demoLink');d.href=CONFIG.demoUrl;d.target='_blank';d.rel='noopener'}
+
 document.getElementById('yr').textContent=new Date().getFullYear();
 const esc=s=>s.replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
@@ -313,5 +321,7 @@ out.innerHTML=`<strong>${T('رسالتك جاهزة:','Your message is ready:')}
 document.getElementById('cp').addEventListener('click',()=>{navigator.clipboard.writeText(msg).catch(()=>{})});});
 }
 </script>
+<a class="wa" id="wa" href="#contact" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.4c.1.3.6 1 1.3 1.6.9.8 1.6 1 1.9 1.1.2.1.4.1.5-.1l.7-.8c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3 0 .2 0 .9-.2 1.3z"/></svg><span lang="ar">واتساب</span><span lang="en">WhatsApp</span></a>
+<script>(function(){var w=document.getElementById('wa');if(window.WAJHA_WA){w.href='https://wa.me/'+window.WAJHA_WA+'?text='+encodeURIComponent('السلام عليكم، أبي استفسر عن موقع لنشاطي / Hi, I am interested in a website');w.target='_blank';w.rel='noopener'}})();</script>
 </body>
 </html>
